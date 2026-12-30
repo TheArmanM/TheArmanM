@@ -68,9 +68,7 @@
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TheArmanM&theme=synthwave" alt="GitHub stats" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=TheArmanM&theme=synthwave" alt="Top languages by commit" />
-<img src="https://streak-stats.demolab.com?user=TheArmanM&theme=synthwave&hide_border=true&background=0d0221&ring=ff2a6d&fire=05d9e8&currStreakLabel=ff2a6d" alt="Contribution streak" />
+<img src="https://raw.githubusercontent.com/TheArmanM/TheArmanM/output/stats-live.svg" width="100%" alt="Live animated GitHub stats — auto-updated every 6 hours" />
 
 </div>
 
