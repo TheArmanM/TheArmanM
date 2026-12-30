@@ -68,7 +68,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/TheArmanM/TheArmanM/output/stats-live.svg" width="100%" alt="Live animated GitHub stats — auto-updated every 6 hours" />
+<img src="./assets/stats-live.svg" width="100%" alt="Live animated GitHub stats — auto-updated every 6 hours" />
 
 </div>
 
