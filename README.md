@@ -46,8 +46,8 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=TheArmanM&show_icons=true&theme=synthwave&hide_border=true&bg_color=0d0221&title_color=ff2a6d&icon_color=05d9e8&text_color=e6edf3" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheArmanM&layout=compact&theme=synthwave&hide_border=true&bg_color=0d0221&title_color=ff2a6d&text_color=e6edf3" alt="Top languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TheArmanM&theme=synthwave" alt="GitHub stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=TheArmanM&theme=synthwave" alt="Top languages" />
 
 </div>
 
