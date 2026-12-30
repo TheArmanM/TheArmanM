@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="260" viewBox="0 0 800 260" role="img" aria-label="Animated data dashboard">
+  <style>
+    .bg{fill:#0d0221}.panel{fill:#140433;stroke:#05d9e8;stroke-opacity:.45}
+    .grid{stroke:#05d9e8;stroke-opacity:.12}
+    .title{font:700 17px 'Courier New',monospace;fill:#05d9e8;letter-spacing:2px}
+    .label{font:12px 'Courier New',monospace;fill:#b8c7ff}
+    .val{font:700 20px 'Courier New',monospace;fill:#f9f002}
+    .line{fill:none;stroke:#ff2a6d;stroke-width:3.5;stroke-linecap:round;stroke-dasharray:900;stroke-dashoffset:900;animation:draw 4s ease-in-out infinite alternate;filter:drop-shadow(0 0 6px #ff2a6d)}
+    .area{fill:#ff2a6d;opacity:.14;animation:pulse 3s ease-in-out infinite alternate}
+    .dot{fill:#f9f002;animation:blinkdot 1.2s ease-in-out infinite alternate}
+    .bar{transform-origin:bottom;transform-box:fill-box;animation:bars 2.6s ease-in-out infinite alternate}
+    .b1{fill:#05d9e8;animation-delay:0s}.b2{fill:#ff2a6d;animation-delay:.35s}.b3{fill:#f9f002;animation-delay:.7s}.b4{fill:#7b2ff7;animation-delay:1.05s}.b5{fill:#05d9e8;animation-delay:1.4s}
+    .donut{fill:none;stroke-width:17;transform-origin:center;transform-box:fill-box;animation:spin 9s linear infinite}
+    .scan{fill:#05d9e8;opacity:.08;animation:scan 4.5s linear infinite}
+    @keyframes draw{to{stroke-dashoffset:0}}
+    @keyframes pulse{from{opacity:.06}to{opacity:.22}}
+    @keyframes blinkdot{from{opacity:.25;r:3}to{opacity:1;r:5.5}}
+    @keyframes bars{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    @keyframes scan{from{transform:translateX(-90px)}to{transform:translateX(880px)}}
+  </style>
+  <rect class="bg" width="800" height="260" rx="14"/>
+  <rect class="scan" width="70" height="260"/>
+  <text class="title" x="28" y="36">📊 DATA_STREAM // LIVE</text>
+  <text class="label" x="600" y="36">churn · sales · insight</text>
+
+  <rect class="panel" x="24" y="52" width="430" height="178" rx="10"/>
+  <g class="grid"><path d="M44 92h390M44 132h390M44 172h390M44 212h390M104 62v158M184 62v158M264 62v158M344 62v158"/></g>
+  <path class="area" d="M48 198 L118 168 L188 182 L258 128 L328 142 L408 84 L408 218 L48 218 Z"/>
+  <path class="line" d="M48 198 L118 168 L188 182 L258 128 L328 142 L408 84"/>
+  <circle class="dot" cx="118" cy="168" r="4"/><circle class="dot" cx="258" cy="128" r="4"/><circle class="dot" cx="408" cy="84" r="4"/>
+  <text class="label" x="44" y="248">revenue trend ↗</text>
+
+  <rect class="panel" x="474" y="52" width="150" height="178" rx="10"/>
+  <g>
+    <rect class="bar b1" x="492" y="118" width="18" height="92" rx="3"/>
+    <rect class="bar b2" x="518" y="92" width="18" height="118" rx="3"/>
+    <rect class="bar b3" x="544" y="132" width="18" height="78" rx="3"/>
+    <rect class="bar b4" x="570" y="76" width="18" height="134" rx="3"/>
+    <rect class="bar b5" x="596" y="106" width="18" height="104" rx="3"/>
+  </g>
+  <text class="label" x="492" y="248">monthly bars</text>
+
+  <rect class="panel" x="644" y="52" width="132" height="178" rx="10"/>
+  <circle cx="710" cy="126" r="40" fill="none" stroke="#2a1458" stroke-width="17"/>
+  <circle class="donut" cx="710" cy="126" r="40" stroke="#ff2a6d" stroke-dasharray="150 102"/>
+  <circle class="donut" cx="710" cy="126" r="40" stroke="#05d9e8" stroke-dasharray="70 182" stroke-dashoffset="-160" style="animation-direction:reverse"/>
+  <text class="val" x="710" y="134" text-anchor="middle">300</text>
+  <text class="label" x="710" y="196" text-anchor="middle">customers</text>
+  <text class="label" x="710" y="216" text-anchor="middle">analyzed</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="280" viewBox="0 0 800 280" role="img" aria-label="Animated cyber security terminal">
+  <style>
+    .bg{fill:#05010f}.win{fill:#0d0221;stroke:#05d9e8;stroke-opacity:.6}
+    .bar{fill:#1b0640}.title{font:700 14px 'Courier New',monospace;fill:#05d9e8;letter-spacing:1px}
+    .t{font:14px 'Courier New',monospace;fill:#39ff88}
+    .p{fill:#ff2a6d}.c{fill:#05d9e8}.y{fill:#f9f002}.dim{fill:#8b949e}
+    .line{opacity:0;animation:show 9s linear infinite}
+    .l1{animation-delay:.2s}.l2{animation-delay:1.5s}.l3{animation-delay:2.8s}.l4{animation-delay:4.1s}.l5{animation-delay:5.4s}.l6{animation-delay:6.7s}
+    .cursor{fill:#39ff88;animation:blink .7s steps(1) infinite}
+    .rain{font:13px 'Courier New',monospace;fill:#05d9e8;opacity:.5;animation:fall 3.4s linear infinite}
+    .shield{fill:none;stroke:#05d9e8;stroke-width:3;filter:drop-shadow(0 0 7px #05d9e8);animation:glow 2s ease-in-out infinite alternate}
+    .lock{fill:none;stroke:#f9f002;stroke-width:3.5;filter:drop-shadow(0 0 6px #f9f002)}
+    .virus{fill:#ff2a6d;filter:drop-shadow(0 0 8px #ff2a6d);transform-origin:center;transform-box:fill-box;animation:virus 1.6s ease-in-out infinite alternate}
+    .spike{stroke:#ff2a6d;stroke-width:3;stroke-linecap:round}
+    .scan{fill:#39ff88;opacity:.06;animation:scan 5s linear infinite}
+    @keyframes show{0%{opacity:0}4%{opacity:1}92%{opacity:1}100%{opacity:0}}
+    @keyframes blink{50%{opacity:0}}
+    @keyframes fall{from{transform:translateY(-70px);opacity:0}25%{opacity:.55}to{transform:translateY(300px);opacity:0}}
+    @keyframes glow{from{stroke-opacity:.55}to{stroke-opacity:1}}
+    @keyframes virus{from{transform:scale(.86) rotate(-7deg)}to{transform:scale(1.12) rotate(7deg)}}
+    @keyframes scan{from{transform:translateY(-40px)}to{transform:translateY(300px)}}
+  </style>
+  <rect class="bg" width="800" height="280" rx="14"/>
+  <g>
+    <text class="rain" x="742" y="20">1010</text>
+    <text class="rain" x="700" y="0" style="animation-delay:1.1s">0110</text>
+    <text class="rain" x="762" y="40" style="animation-delay:2s">1101</text>
+    <text class="rain" x="660" y="10" style="animation-delay:.6s">0011</text>
+  </g>
+  <rect class="win" x="24" y="22" width="520" height="236" rx="12"/>
+  <rect class="bar" x="24" y="22" width="520" height="34" rx="12"/>
+  <circle cx="46" cy="39" r="6" fill="#ff2a6d"/><circle cx="68" cy="39" r="6" fill="#f9f002"/><circle cx="90" cy="39" r="6" fill="#39ff88"/>
+  <text class="title" x="112" y="44">root@thearmanm: ~/cyber-defense</text>
+  <rect class="scan" x="24" width="520" height="26"/>
+  <text class="t line l1" x="44" y="92"><tspan class="p">$</tspan> nmap --scan network.local</text>
+  <text class="t line l2" x="44" y="120"><tspan class="c">[OK]</tspan> ports audited · firewall active 🛡️</text>
+  <text class="t line l3" x="44" y="148"><tspan class="p">$</tspan> ./forensics --cctv evidence.img</text>
+  <text class="t line l4" x="44" y="176"><tspan class="y">[!!]</tspan> virus signature detected 🦠</text>
+  <text class="t line l5" x="44" y="204"><tspan class="c">[OK]</tspan> threat quarantined · data locked 🔒</text>
+  <text class="t line l6" x="44" y="232"><tspan class="p">$</tspan> status --secure <tspan class="y">ALL SYSTEMS GREEN</tspan></text>
+  <rect class="cursor" x="330" y="220" width="9" height="16"/>
+
+  <g transform="translate(612,58)">
+    <path class="shield" d="M48 0 L92 16 V52 C92 86 72 108 48 120 C24 108 4 86 4 52 V16 Z"/>
+    <path d="M30 58 L44 72 L68 40" fill="none" stroke="#39ff88" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="48" y="146" text-anchor="middle" font-family="'Courier New',monospace" font-size="13" fill="#05d9e8">SHIELD ON</text>
+  </g>
+  <g transform="translate(724,196)">
+    <g class="virus">
+      <circle r="17"/>
+      <g class="spike"><path d="M0-17V-30M12-12L21-21M17 0H30M12 12L21 21M0 17V30M-12 12L-21 21M-17 0H-30M-12-12L-21-21"/></g>
+      <circle cx="-6" cy="-4" r="3.5" fill="#0d0221"/><circle cx="7" cy="5" r="2.8" fill="#0d0221"/>
+    </g>
+  </g>
+  <g transform="translate(592,196)">
+    <path class="lock" d="M14 26 V14 a16 16 0 0 1 32 0 V26"/>
+    <rect x="4" y="26" width="52" height="40" rx="8" fill="#140433" stroke="#f9f002" stroke-width="3"/>
+    <circle cx="30" cy="42" r="6" fill="#f9f002"/><rect x="27" y="44" width="6" height="12" fill="#f9f002"/>
+  </g>
+  <text x="668" y="262" text-anchor="middle" font-family="'Courier New',monospace" font-size="12" fill="#ff2a6d">threat contained</text>
+</svg>
