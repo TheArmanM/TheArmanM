@@ -122,7 +122,7 @@ export function buildSvg(d) {
 
   const langSvg = d.languages
     .map((l, i) => {
-      const y = 96 + i * 44;
+      const y = 124 + i * 40;
       const color = LANG_COLORS[l.name] || LANG_COLORS.Other;
       const w = Math.max(8, Math.round(l.pct * 2.4));
       return `<g>
@@ -188,7 +188,7 @@ export function buildSvg(d) {
   </g>
   <text class="label" x="720" y="214" text-anchor="middle">day streak</text>
   <text class="num" x="720" y="248" text-anchor="middle">${d.contributions}</text>
-  <text class="sub" x="720" y="268" text-anchor="middle">contributions</text>
+  <text class="sub" x="720" y="268" text-anchor="middle">contrib. (1 year)</text>
   <text class="sub" x="720" y="296" text-anchor="middle">best: ${d.longestStreak} days</text>
 </svg>
 `;
