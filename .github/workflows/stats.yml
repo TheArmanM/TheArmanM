@@ -31,11 +31,15 @@ jobs:
           GITHUB_USER: ${{ github.repository_owner }}
         run: node scripts/generate-stats.mjs
 
-      - name: Push stats to output branch (keep snake files)
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-          keep_files: true
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit stats SVG to main (assets/)
+        run: |
+          cp dist/stats-live.svg assets/stats-live.svg
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats-live.svg
+          if git diff --cached --quiet; then
+            echo "No changes to stats SVG"
+          else
+            git commit -m "chore: update live stats SVG [skip ci]"
+            git push
+          fi
