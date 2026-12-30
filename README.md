@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:ff2a6d,100:05d9e8&height=220&section=header&text=TheArmanM&fontSize=72&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=DATA%20ANALYST%20%2F%2F%20FULL-STACK%20DEVELOPER&descAlignY=60&descSize=17" width="100%" alt="TheArmanM — Data Analyst // Full-Stack Developer" />
+<p align="center"><img src="./assets/header-cyberpunk.jpg" alt="TheArmanM cyberpunk pixel office" width="100%"/></p>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=05D9E8&center=true&vCenter=true&width=660&lines=Data+mentah+jadi+keputusan+bisnis;Building+SaaS+for+schools+%26+creators;Next.js+%2B+Python+%2B+SQL+%2B+Power+BI;Open+to+work+%26+freelance+projects" alt="Typing intro" />
 
@@ -90,7 +90,7 @@
 
 <img src="./assets/neon-divider.svg" width="100%" alt="" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:05d9e8,50:ff2a6d,100:0d0221&height=110&section=footer" width="100%" alt="" />
+<p align="center"><img src="./assets/footer-nocat.jpg" alt="Cyberpunk neon city footer" width="100%"/></p>
 
 *From Brebes, building for the internet.* ⚡
 
